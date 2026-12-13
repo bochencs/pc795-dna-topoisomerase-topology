@@ -1,0 +1,1 @@
+{"valid": true, "level": "A", "milestone": "L3", "score": 8, "objective": 8, "improves_record": true, "message": "Certified a strictly greater trefoil-to-unknot flux.", "trefoil_to_unknot": [5290652, 5290652], "unknot_to_trefoil": [876448, 876448], "flux_excess": [4414204, 4414204]}
